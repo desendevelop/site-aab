@@ -22,7 +22,7 @@
     "19.jpeg",
   ];
 
-  const FLASH_MS = 85;
+  const FLASH_MS = 150;
   const FINALE_HOLD_MS = 2400;
 
   const intro = document.getElementById("intro");
